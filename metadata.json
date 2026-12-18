@@ -1,0 +1,6 @@
+{
+  "name": "DARGAN",
+  "description": "Sites web, QR Codes intelligents et cartes de fidélité pour les restaurants et commerces de Pointe-Noire.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

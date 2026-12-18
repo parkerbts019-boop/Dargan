@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>DARGAN – Sites et QR Codes qui font revenir les clients</title>
+<meta name="claude:search" content="Site de DARGAN, agence digitale de Pointe-Noire (Congo). Expérience 3D pilotée par le défilement : un téléphone, un QR Code, une carte de fidélité et des commandes WhatsApp se succèdent sur une forme organique qui change de couleur. Ressemble à un site de lancement de produit haut de gamme.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="dark">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,300..800&family=Instrument+Serif:ital@1&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#07202A;--ink2:#0C2F3B;--cream:#F5EDE0;--gold:#E9B44C;--coral:#FF5436;--mut:#9fb7bd;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*,*::before,*::after{box-sizing:border-box}
+html{color-scheme:dark;scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--ink);color:var(--cream);font:400 17px/1.6 "Bricolage Grotesque","Helvetica Neue",Arial,sans-serif;overflow-x:hidden}
+body::before{content:"";position:fixed;inset:0;z-index:0;pointer-events:none;background:radial-gradient(520px circle at var(--mx,50%) var(--my,40%),rgba(233,180,76,.13),transparent 70%)}
+body::after{content:"";position:fixed;inset:0;z-index:60;pointer-events:none;opacity:.07;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence baseFrequency='.8' numOctaves='2'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+.serif{font-family:"Instrument Serif",Georgia,serif;font-style:italic;font-weight:400}
+nav{position:fixed;top:0;left:0;right:0;z-index:40;display:flex;justify-content:space-between;align-items:center;padding:calc(16px + env(safe-area-inset-top,0px)) 5vw 16px}
+.wm{display:flex;align-items:center;font-weight:600;font-size:24px;letter-spacing:.22em;color:var(--cream)}
+.wm svg{height:.72em;width:.74em;fill:var(--gold);margin:0 .02em}
+.btn{display:inline-block;border:0;cursor:pointer;font:700 16px "Bricolage Grotesque",sans-serif;color:var(--ink);background:var(--coral);text-decoration:none;padding:15px 28px;border-radius:999px;box-shadow:0 0 0 2px var(--ink),0 0 0 4px var(--gold),0 12px 44px rgba(255,84,54,.55);animation:pl 2.6s infinite;transition:transform .15s}
+.btn:hover{transform:translateY(-2px) scale(1.04)}
+.btn.sm{padding:10px 20px;font-size:14px;animation:none}
+@keyframes pl{50%{box-shadow:0 0 0 2px var(--ink),0 0 0 4px var(--cream),0 12px 70px rgba(255,84,54,.95)}}
+#reel{height:720vh;position:relative}
+.stick{position:sticky;top:0;height:100svh;overflow:hidden}
+#bl{position:absolute;left:50%;top:50%;width:min(94vw,86vh);height:min(94vw,86vh);transform:translate(-50%,-50%);z-index:1;overflow:visible}
+.tt{position:absolute;left:50%;top:46%;z-index:2;font-weight:800;font-size:clamp(84px,25vw,380px);letter-spacing:-.045em;line-height:1;white-space:nowrap;color:rgba(245,237,224,.06);-webkit-text-stroke:1.5px rgba(245,237,224,.5);will-change:transform}
+#gl{position:absolute;inset:0;width:100%;height:100%;z-index:3}
+.cap{position:absolute;z-index:5;left:6vw;bottom:calc(7vh + env(safe-area-inset-bottom,0px));width:min(430px,88vw);opacity:0;transform:translateY(28px);transition:opacity .5s,transform .5s;pointer-events:none}
+.cap.on{opacity:1;transform:none;pointer-events:auto}
+.cap h2{font-weight:700;font-size:clamp(30px,4.2vw,54px);line-height:1;margin:0 0 10px;letter-spacing:-.02em}
+.cap p{margin:0 0 14px;font-size:clamp(18px,1.8vw,22px);line-height:1.35;color:var(--cream)}
+.cap .pr{display:block;color:var(--gold);font-size:17px;font-weight:600;margin-bottom:18px}
+.dots{position:absolute;z-index:6;right:4vw;top:50%;transform:translateY(-50%);display:grid;gap:14px}
+.dots button{width:12px;height:12px;border-radius:50%;border:1.5px solid var(--cream);background:transparent;padding:0;cursor:pointer;transition:.3s}
+.dots button.on{background:var(--coral);border-color:var(--coral);transform:scale(1.5)}
+.hint{position:absolute;z-index:5;right:6vw;bottom:calc(5vh + env(safe-area-inset-bottom,0px));color:var(--mut);font-size:14px}
+.nogl #gl{display:none}
+section.pad{position:relative;z-index:2;padding:130px 7vw;background:var(--ink)}
+h2.big{font-weight:700;font-size:clamp(34px,5.6vw,80px);line-height:1;letter-spacing:-.03em;margin:0 0 14px}
+.lead{color:var(--mut);max-width:560px;font-size:19px}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:40px;margin-top:54px;counter-reset:s}
+.steps div{counter-increment:s;border-top:2px solid var(--gold);padding-top:20px}
+.steps div::before{content:counter(s);font:italic 56px "Instrument Serif",Georgia,serif;color:var(--gold)}
+.steps h3{margin:4px 0 6px;font-size:22px;font-weight:600}.steps p{margin:0;color:var(--mut)}
+.calc{margin-top:60px;border:1px solid rgba(233,180,76,.35);border-radius:28px;padding:36px;max-width:780px;background:var(--ink2)}
+.row{display:flex;flex-wrap:wrap;gap:24px}.row label{flex:1 1 220px;font-size:15px;color:var(--mut)}
+.row output{display:block;color:var(--cream);font-size:26px;margin-top:4px}
+input[type=range]{width:100%;accent-color:var(--coral);margin-top:12px}
+.res{font-size:clamp(36px,6.4vw,76px);font-weight:700;color:var(--gold);margin:26px 0 4px;letter-spacing:-.03em}
+.note{color:var(--mut);font-size:14px}
+.final{position:relative;z-index:2;text-align:center;padding:150px 7vw 90px;background:var(--gold);color:var(--ink)}
+.final h2{font-weight:800;font-size:clamp(36px,7vw,104px);line-height:.98;letter-spacing:-.04em;margin:0 0 38px}
+.final .btn{box-shadow:0 0 0 2px var(--gold),0 0 0 4px var(--ink),0 12px 44px rgba(7,32,42,.4)}
+footer{position:relative;z-index:2;text-align:center;color:var(--mut);padding:30px 5vw 50px;font-size:14px;background:var(--ink)}
+footer a{color:var(--gold)}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--cream);outline-offset:3px}
+@media(max-width:800px){.cap{left:6vw;right:6vw;width:auto}.hint{display:none}.dots{right:3vw}}
+@media(prefers-reduced-motion:reduce){*{animation-duration:.01s!important;animation-iteration-count:1!important;transition:none!important}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute"><symbol id="tri" viewBox="0 0 60 60"><path fill-rule="evenodd" d="M30 0 L60 60 L0 60 Z M30 26 L41 49 L19 49 Z"/></symbol></svg>
+<nav><div class="wm" aria-label="DARGAN">D<svg aria-hidden="true"><use href="#tri"/></svg>RG<svg aria-hidden="true"><use href="#tri"/></svg>N</div><a class="btn sm wa" href="#" data-m="Bonjour DARGAN, je veux voir une démo pour mon commerce.">Démo gratuite</a></nav>
+
+<section id="reel">
+<div class="stick">
+<svg id="bl" viewBox="-100 -100 200 200" aria-hidden="true"><path id="blp" d=""/></svg>
+<div class="tt" aria-hidden="true">DARGAN</div><div class="tt" aria-hidden="true">VITRINE</div><div class="tt" aria-hidden="true">QR CODE</div><div class="tt" aria-hidden="true">FIDÉLITÉ</div><div class="tt" aria-hidden="true">COMMANDES</div>
+<canvas id="gl" aria-hidden="true"></canvas>
+<div class="cap on"><h2>Des solutions qui font revenir les clients.</h2><p class="serif">Sites et QR Codes sur-mesure pour les commerces de Pointe-Noire.</p><a class="btn wa" href="#" data-m="Bonjour DARGAN, je veux ma démo gratuite avec mes vraies photos.">Voir ma démo gratuite</a></div>
+<div class="cap"><h2>Ta vitrine qui vend 24h/24.</h2><p class="serif">Menu avec prix en FCFA, panier, et commande WhatsApp en 10 secondes.</p><span class="pr">Site web sur-mesure · 120 000 FCFA + 25 000 FCFA / mois</span><a class="btn wa" href="#" data-m="Bonjour DARGAN, l’offre Site web sur-mesure m’intéresse.">Je veux mon site</a></div>
+<div class="cap"><h2>Ta carte qui ne se perd jamais.</h2><p class="serif">Un scan : le client voit ton menu, ta carte de fidélité et ton bouton WhatsApp.</p><span class="pr">QR Code intelligent · 60 000 FCFA + 15 000 FCFA / mois</span><a class="btn wa" href="#" data-m="Bonjour DARGAN, l’offre QR Code intelligent m’intéresse.">Je veux mon QR Code</a></div>
+<div class="cap"><h2>Un tampon par visite. Jamais jeté.</h2><p class="serif">Dans Apple Wallet ou Google Wallet. Et une notification pour remplir tes mardis calmes.</p><span class="pr">Incluse dans le QR Code intelligent</span><a class="btn wa" href="#" data-m="Bonjour DARGAN, je veux la carte de fidélité digitale.">Je veux ma carte</a></div>
+<div class="cap"><h2>Les commandes arrivent chez toi.</h2><p class="serif">Déjà rédigées, sur ton WhatsApp. Les deux ensemble : le QR Code est offert.</p><span class="pr">120 000 FCFA + 25 000 FCFA / mois</span><a class="btn wa" href="#" data-m="Bonjour DARGAN, je veux l’offre combinée avec le QR Code offert.">Je prends les deux</a></div>
+<div class="dots" role="tablist"></div>
+<div class="hint">Fais défiler</div>
+</div>
+</section>
+
+<section class="pad">
+<h2 class="big">Comment on avance</h2>
+<div class="steps">
+<div><h3>Démo gratuite</h3><p>On te montre ton site avec tes vraies photos, avant que tu paies quoi que ce soit.</p></div>
+<div><h3>Tu décides</h3><p>Tu regardes, tu en parles avec ton associé. Pas de pression.</p></div>
+<div><h3>Tu es en ligne</h3><p>On active, tu reçois ton QR Code, et les commandes arrivent sur ton WhatsApp.</p></div>
+</div>
+<div class="calc">
+<h3 style="margin:0 0 22px;font-size:26px;font-weight:600">Combien tu laisses partir ?</h3>
+<div class="row">
+<label>Clients qui demandent le menu en DM, par semaine<output id="o1">10</output><input id="r1" type="range" min="1" max="60" value="10"></label>
+<label>Panier moyen (FCFA)<output id="o2">5 000</output><input id="r2" type="range" min="1000" max="30000" step="500" value="5000"></label>
+</div>
+<div class="res" id="res">0 FCFA</div>
+<div class="note">Estimation par mois si chaque demande sans menu clair partait ailleurs. Ajuste avec tes vrais chiffres.</div>
+</div>
+</section>
+
+<section class="final"><h2>Ton concurrent a déjà un menu.<br>Et toi ?</h2><a class="btn wa" href="#" data-m="Bonjour DARGAN, je veux ma démo gratuite.">Parler à DARGAN sur WhatsApp</a></section>
+<footer>DARGAN · Pointe-Noire, République du Congo · <a href="https://instagram.com/dargan_pnr" rel="noopener">@dargan_pnr</a></footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script>
+const WA="242057982871";
+document.querySelectorAll(".wa").forEach(a=>a.href="https://wa.me/"+WA+"?text="+encodeURIComponent(a.dataset.m));
+addEventListener("pointermove",e=>{document.body.style.setProperty("--mx",e.clientX+"px");document.body.style.setProperty("--my",e.clientY+"px")});
+const f=n=>n.toLocaleString("fr-FR").replace(/\u202f/g," ");
+function calc(){const a=+r1.value,b=+r2.value;o1.textContent=a;o2.textContent=f(b);res.textContent=f(a*4*b)+" FCFA"}r1.oninput=r2.oninput=calc;calc();
+const cl=x=>Math.min(1,Math.max(0,x)),ez=t=>t<.5?4*t*t*t:1-Math.pow(-2*t+2,3)/2,ss=(a,b,x)=>{x=cl((x-a)/(b-a));return x*x*(3-2*x)};
+const reel=document.getElementById("reel"),caps=[...document.querySelectorAll(".cap")],tts=[...document.querySelectorAll(".tt")],dots=document.querySelector(".dots");
+let tgt=0,sp=0,act=-1,mxn=0,myn=0,vis=true;
+caps.forEach((c,i)=>{const b=document.createElement("button");b.setAttribute("aria-label","Scène "+(i+1));b.onclick=()=>scrollTo({top:reel.offsetTop+i/4*(reel.offsetHeight-innerHeight),behavior:"smooth"});dots.appendChild(b)});
+function scr(){const p=cl(-reel.getBoundingClientRect().top/(reel.offsetHeight-innerHeight)),x=p*4,i=Math.min(3,Math.floor(x));tgt=i+ss(.3,.7,x-i)}
+addEventListener("scroll",scr,{passive:true});scr();
+addEventListener("pointermove",e=>{mxn=e.clientX/innerWidth-.5;myn=e.clientY/innerHeight-.5});
+new IntersectionObserver(e=>vis=e[0].isIntersecting).observe(reel);
+/* forme organique */
+const BR=[[1,.86,1.04,.92,1,.84,1.06,.9],[.92,1.05,.88,1.04,.9,1.06,.86,1.02],[1.04,.9,1.02,.84,1.05,.92,.9,1],[.88,1.02,.94,1.06,.86,1,1.04,.9],[1,.9,1.06,.88,1.02,.9,1,.86]],BC=["#E9B44C","#1F5B66","#F5EDE0","#FF5436","#E9B44C"],hx=h=>[1,3,5].map(k=>parseInt(h.substr(k,2),16));
+function blob(t){const i=Math.min(3,Math.floor(sp)),fr=sp-i,K=8,P=[];
+for(let k=0;k<K;k++){const r=80*(BR[i][k]*(1-fr)+BR[i+1][k]*fr+Math.sin(t*.0009+k*1.7)*.035),a=k/K*6.2832+t*.00007;P.push([r*Math.cos(a),r*Math.sin(a)])}
+let d="M"+P[0];for(let k=0;k<K;k++){const a=P[(k+K-1)%K],b=P[k],c=P[(k+1)%K],e=P[(k+2)%K];d+=`C${b[0]+(c[0]-a[0])/6},${b[1]+(c[1]-a[1])/6} ${c[0]-(e[0]-b[0])/6},${c[1]-(e[1]-b[1])/6} ${c}`}
+const A=hx(BC[i]),B=hx(BC[i+1]);blp.setAttribute("d",d+"Z");blp.setAttribute("fill","rgb("+A.map((v,k)=>Math.round(v+(B[k]-v)*fr)).join(",")+")")}
+function ui(){const n=Math.round(sp);if(n!==act){act=n;caps.forEach((c,i)=>c.classList.toggle("on",i===n));[...dots.children].forEach((b,i)=>b.classList.toggle("on",i===n))}
+tts.forEach((e,i)=>{const d=i-sp;e.style.transform=`translate(-50%,-50%) translateX(${d*62}vw)`;e.style.opacity=cl(1.15-Math.abs(d)*.9)})}
+/* scène 3D */
+let R=null;try{R=new THREE.WebGLRenderer({canvas:document.getElementById("gl"),antialias:true,alpha:true})}catch(e){document.body.classList.add("nogl")}
+let draw3=()=>{};
+if(R){
+R.setPixelRatio(Math.min(devicePixelRatio,2));
+const S=new THREE.Scene(),C=new THREE.PerspectiveCamera(40,1,.1,60);
+S.add(new THREE.AmbientLight(0xffffff,.6));
+const K1=new THREE.DirectionalLight(0xfff0cf,1.7);K1.position.set(3,5,6);S.add(K1);
+const K2=new THREE.PointLight(0xff5436,2.2,30);K2.position.set(-5,-2,4);S.add(K2);
+const K3=new THREE.PointLight(0x6fd3e0,1.4,30);K3.position.set(5,-3,3);S.add(K3);
+const TX=[];
+function mk(w,h,fn){const k=document.createElement("canvas");k.width=w;k.height=h;const x=k.getContext("2d"),t=new THREE.CanvasTexture(k);t.anisotropy=4;t.d=()=>{x.clearRect(0,0,w,h);x.textAlign="left";x.textBaseline="alphabetic";fn(x,w,h);t.needsUpdate=true};t.d();TX.push(t.d);return t}
+const FN="'Bricolage Grotesque',sans-serif";
+function rr(x,a,b,w,h,r){x.beginPath();x.moveTo(a+r,b);x.arcTo(a+w,b,a+w,b+h,r);x.arcTo(a+w,b+h,a,b+h,r);x.arcTo(a,b+h,a,b,r);x.arcTo(a,b,a+w,b,r);x.closePath()}
+function phone(tex){const g=new THREE.Group(),b=new THREE.BoxGeometry(1.5,3,.2);
+g.add(new THREE.Mesh(b,new THREE.MeshPhongMaterial({color:0x061a21,shininess:110,specular:0xe9b44c})));
+g.add(new THREE.LineSegments(new THREE.EdgesGeometry(b),new THREE.LineBasicMaterial({color:0xf5ede0})));
+const s=new THREE.Mesh(new THREE.PlaneGeometry(1.34,2.82),new THREE.MeshBasicMaterial({map:tex}));s.position.z=.101;g.add(s);return g}
+const menu=mk(268,564,(x,w,h)=>{x.fillStyle="#F5EDE0";x.fillRect(0,0,w,h);x.fillStyle="#07202A";x.fillRect(0,0,w,92);x.fillStyle="#E9B44C";x.font="700 26px "+FN;x.fillText("TON RESTO",20,56);
+[["🍕","Pizza maison","5 000"],["🍗","Poulet braisé","6 500"],["🍔","Burger double","4 000"],["🥤","Boisson","1 000"]].forEach((r,i)=>{const y=118+i*92;x.font="40px sans-serif";x.fillText(r[0],18,y+42);x.fillStyle="#07202A";x.font="600 20px "+FN;x.fillText(r[1],72,y+28);x.fillStyle="#C4501F";x.font="500 17px "+FN;x.fillText(r[2]+" FCFA",72,y+54)});
+x.fillStyle="#FF5436";rr(x,18,h-86,w-36,56,28);x.fill();x.fillStyle="#07202A";x.font="700 19px "+FN;x.textAlign="center";x.fillText("Commander · WhatsApp",w/2,h-51)});
+const cart=mk(268,564,(x,w,h)=>{x.fillStyle="#0C2F3B";x.fillRect(0,0,w,h);x.fillStyle="#F5EDE0";x.font="700 28px "+FN;x.fillText("Ton panier",20,64);
+[["2 × Pizza maison","10 000"],["1 × Boisson","1 000"]].forEach((r,i)=>{const y=110+i*70;x.font="500 20px "+FN;x.fillStyle="#F5EDE0";x.fillText(r[0],20,y+22);x.fillStyle="#9fb7bd";x.fillText(r[1]+" FCFA",20,y+48)});
+x.fillStyle="#E9B44C";x.font="700 34px "+FN;x.fillText("11 000 FCFA",20,300);x.fillStyle="#9fb7bd";x.font="18px "+FN;x.fillText("📍 Pointe-Noire · Ouvert",20,340);
+x.fillStyle="#FF5436";rr(x,18,h-100,w-36,64,32);x.fill();x.fillStyle="#07202A";x.font="700 20px "+FN;x.textAlign="center";x.fillText("Envoyer sur WhatsApp",w/2,h-60)});
+const g0=phone(menu),g1=new THREE.Group();g1.add(phone(cart));
+const chips=["📍 Google Maps","🛒 Panier","⚡ 10 secondes"].map((t,i)=>{const m=new THREE.Mesh(new THREE.PlaneGeometry(1.7,.5),new THREE.MeshBasicMaterial({transparent:true,map:mk(340,100,(x,w,h)=>{x.fillStyle="#F5EDE0";rr(x,4,4,w-8,h-8,46);x.fill();x.fillStyle="#07202A";x.font="600 32px "+FN;x.textAlign="center";x.fillText(t,w/2,64)})}));g1.add(m);return m});
+/* QR */
+const g2=new THREE.Group(),qt=mk(420,420,(x,w)=>{x.fillStyle="#F5EDE0";x.fillRect(0,0,w,w);const n=25,m=(w-40)/n;let s=7;const rn=()=>(s=(s*16807)%2147483647)/2147483647;x.fillStyle="#07202A";
+for(let i=0;i<n;i++)for(let j=0;j<n;j++){if((i<8&&j<8)||(i>16&&j<8)||(i<8&&j>16)||(Math.abs(i-12)<4&&Math.abs(j-12)<4))continue;if(rn()>.52)x.fillRect(20+i*m,20+j*m,m-1,m-1)}
+[[0,0],[18,0],[0,18]].forEach(([a,b])=>{x.fillStyle="#07202A";x.fillRect(20+a*m,20+b*m,7*m,7*m);x.fillStyle="#F5EDE0";x.fillRect(20+(a+1)*m,20+(b+1)*m,5*m,5*m);x.fillStyle="#07202A";x.fillRect(20+(a+2)*m,20+(b+2)*m,3*m,3*m)});
+x.fillStyle="#07202A";x.fillRect(w/2-46,w/2-46,92,92);x.strokeStyle="#E9B44C";x.lineWidth=9;x.lineJoin="round";x.beginPath();x.moveTo(w/2,w/2-28);x.lineTo(w/2+28,w/2+24);x.lineTo(w/2-28,w/2+24);x.closePath();x.stroke()});
+const qb=new THREE.BoxGeometry(2.7,2.7,.16);g2.add(new THREE.Mesh(qb,new THREE.MeshPhongMaterial({color:0xf5ede0,shininess:80})));
+const qf=new THREE.Mesh(new THREE.PlaneGeometry(2.5,2.5),new THREE.MeshBasicMaterial({map:qt}));qf.position.z=.081;g2.add(qf);
+const scan=new THREE.Mesh(new THREE.PlaneGeometry(2.7,.07),new THREE.MeshBasicMaterial({color:0xff5436}));scan.position.z=.12;g2.add(scan);
+/* fidélité */
+let stamps=0;const lt=mk(640,400,(x,w,h)=>{const g=x.createLinearGradient(0,0,w,h);g.addColorStop(0,"#0C2F3B");g.addColorStop(1,"#07202A");x.fillStyle=g;x.fillRect(0,0,w,h);x.strokeStyle="#E9B44C";x.lineWidth=6;x.strokeRect(10,10,w-20,h-20);x.fillStyle="#F5EDE0";x.font="700 38px "+FN;x.fillText("CARTE FIDÉLITÉ",40,88);x.font="24px "+FN;x.fillStyle="#9fb7bd";x.fillText("1 visite = 1 tampon",40,126);
+for(let k=0;k<8;k++){const cx=100+(k%4)*145,cy=225+Math.floor(k/4)*105;x.beginPath();x.arc(cx,cy,42,0,7);if(k<stamps){x.fillStyle="#E9B44C";x.fill();x.fillStyle="#07202A";x.font="700 44px sans-serif";x.textAlign="center";x.fillText("✔",cx,cy+15);x.textAlign="left"}else{x.strokeStyle="#3b6a75";x.lineWidth=3;x.setLineDash([6,6]);x.stroke();x.setLineDash([])}}});
+const g3=new THREE.Group(),lb=new THREE.BoxGeometry(3.4,2.12,.07);g3.add(new THREE.Mesh(lb,new THREE.MeshPhongMaterial({color:0x07202a,shininess:90,specular:0xe9b44c})));
+const lf=new THREE.Mesh(new THREE.PlaneGeometry(3.3,2.06),new THREE.MeshBasicMaterial({map:lt}));lf.position.z=.036;g3.add(lf);
+/* commandes */
+const g4=new THREE.Group(),ot=mk(640,300,(x,w,h)=>{x.fillStyle="#F5EDE0";rr(x,6,6,w-12,h-40,36);x.fill();x.beginPath();x.moveTo(60,h-36);x.lineTo(40,h-6);x.lineTo(110,h-36);x.fill();x.fillStyle="#07202A";x.font="700 40px "+FN;x.fillText("Commande reçue ✔",40,86);x.font="500 28px "+FN;x.fillStyle="#3b6a75";x.fillText("2 pizzas maison · 1 boisson",40,140);x.fillStyle="#C4501F";x.font="700 36px "+FN;x.fillText("11 000 FCFA",40,200)});
+g4.add(new THREE.Mesh(new THREE.PlaneGeometry(3.4,1.6),new THREE.MeshBasicMaterial({map:ot,transparent:true})));
+const ring=new THREE.Mesh(new THREE.TorusGeometry(2.3,.025,12,90),new THREE.MeshBasicMaterial({color:0xe9b44c}));g4.add(ring);
+const OB=[g0,g1,g2,g3,g4];OB.forEach(g=>S.add(g));
+/* pièces */
+const N=110,cg=new THREE.CylinderGeometry(.16,.16,.04,26);cg.rotateX(Math.PI/2);
+const M=new THREE.InstancedMesh(cg,new THREE.MeshPhongMaterial({color:0xe9b44c,specular:0xfff0aa,shininess:130,emissive:0x3a2800}),N);S.add(M);
+const CD=[];for(let i=0;i<N;i++)CD.push({a:Math.random()*6.283,r:2+Math.random()*1.9,y:(Math.random()-.5)*4,d:Math.random(),s:.5+Math.random()*1.4,fx:(Math.random()<.5?-1:1)*(7+Math.random()*4),fy:(Math.random()-.5)*6});
+let Y0=0;function rsz(){const w=innerWidth,h=innerHeight,a=w/h;R.setSize(w,h,false);C.aspect=a;C.position.z=a<.8?12.5:9;C.updateProjectionMatrix();Y0=a<.8?1.1:0}rsz();addEventListener("resize",rsz);
+const o=new THREE.Object3D(),v=new THREE.Vector3(),Z=new THREE.Vector3(0,0,.4);
+draw3=t=>{const intro=ez(cl(t/2000));
+OB.forEach((g,i)=>{const d=sp-i,w=ez(cl(1-Math.abs(d)*1.4)),s=w*(i?1:intro);g.visible=s>.01;g.scale.setScalar(Math.max(.001,s));g.position.set(-d*.8,Y0+Math.sin(t*.001+i)*.09-Math.abs(d)*.5,0);g.rotation.y=d*2.3+mxn*.45+(i==0?Math.sin(t*.0007)*.35:i==2?-.3:0);g.rotation.x=-.06+myn*.18});
+chips.forEach((c,i)=>{const a=t*.0008+i*2.1;c.position.set(Math.cos(a)*1.9,(i-1)*.9+Math.sin(t*.002+i)*.08,Math.sin(a)*.9+.6)});
+scan.position.y=Math.sin(t*.003)*1.2;ring.rotation.set(1.2,t*.0006,t*.0004);
+const n=Math.round(cl(sp-2.55)/.85*8);if(n!==stamps){stamps=n;lt.d()}
+const w4=ez(cl(sp-3));
+for(let i=0;i<N;i++){const c=CD[i],a=c.a+t*.0003*c.s,tt=(t*.0004+c.d)%1;
+v.set(Math.cos(a)*c.r,c.y*.7,Math.sin(a)*c.r*.5-.2).lerp(new THREE.Vector3(c.fx,c.fy,-1).lerp(Z,tt),w4);
+o.position.copy(v);o.rotation.set(t*.002*c.s,t*.0015*c.s+i,0);o.scale.setScalar(Math.max(.001,(1-w4*tt*tt*tt*.9)*(i%3?1:intro)));o.updateMatrix();M.setMatrixAt(i,o.matrix)}
+M.instanceMatrix.needsUpdate=true;R.render(S,C)};
+document.fonts&&document.fonts.ready.then(()=>TX.forEach(d=>d()));
+}
+function fr(t){requestAnimationFrame(fr);if(!vis)return;sp+=(tgt-sp)*.08;blob(t);ui();draw3(t)}
+requestAnimationFrame(fr);
+</script>
+</body>
+</html>
